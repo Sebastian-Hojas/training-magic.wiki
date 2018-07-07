@@ -57,3 +57,4 @@ The aim is heavily derived from the needs of the participants, the organisation 
 
 - Start with Why
 - NAOMMIE booklets
+- https://www.salto-youth.net/downloads/toolbox_tool_download-file-1371/project%20planning%20booklet%20NAOMMIE.pdf
