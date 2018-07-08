@@ -31,7 +31,6 @@ There are several ways of collecting needs beforehand:
 - **Feedback** (especially for longer trainings): Listening to feedback during and after a workshop can be useful to understand whether the content and approach resonates with the audience, giving a chance to adapt. 
 
 When in contact with trainees, different angles can be used to harvest needs:
-There are different focuses:
 - Self assessment of competences
 - Asking for learning goals
 - Asking for their personal motivation
