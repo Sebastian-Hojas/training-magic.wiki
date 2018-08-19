@@ -1,0 +1,1 @@
+> Your trainees are not your enemies. If you are working for someone, work with them.
