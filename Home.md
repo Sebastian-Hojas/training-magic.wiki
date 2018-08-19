@@ -1,1 +1,1 @@
-Welcome to the training-magic wiki!
+This is a WIP collection of concepts, opinions and resources for trainers and designers of learning environments.
