@@ -1,9 +1,18 @@
 When designing and planing trainings, it can be tempting to jump straight to implementing an idea one has in their head. To design a training that is **relevant and useful** to the participants, there are several approaches to structure the preparation.
 
-# NAOMMIE
+# NAOMMIE or "Start With Why"
 
 One tool to structure the preparation is NAOMMIE, an acronym for the different stages during preparation. The core idea is to tailor a solution to the individual needs of a group of people.
 The methodology has been used for various different experiences: training modules, longer trainings, projects, meetings, ..
+
+It covers
+1. Needs of participants and the organisation
+2. Aim of the event
+3. Objectives
+4. Methodology (how the objectives will be met)
+5. Methods (mapping out activities)
+6. Implementation details
+7. Evaluation (collecting feedback and evaluating objectives)
 
 ## Needs
 
@@ -59,8 +68,43 @@ The aim is heavily derived from the needs of the participants, the organisation 
 
 > The Lean Service Creation Crash Course aim to support participants in their journey of tackling problems and pushing for changing the ways of working with our clients to a more collaborative, fun, lean and efficient way. (Lean Service Creation training, 2018, Futurice)
 
-## References
+## Objectives
 
-- Start with Why
+To concretise the aim, objectives can be used. The idea is to create measurable, evaluable & realistic checkboxes for your training.
+Some examples we have seen before:
+
+- Participants have heard about NAOMMIE
+- Participants practiced creating a NAOMMIE for one module
+- Participants had 2h+ down time per day	
+- Participants applied one learning design method
+- Participants had 2+ opportunities to have 1x1 coaching
+
+It can be helpful to structure objectives focusing on preparation (before training), delivery (during) and resulting impact (after).
+
+## Methodology
+
+This phase helps build a coherent theme of the training. Think about values and approaches that should be visible in all methods. This is especially important for trainings that are hosted by multiple people.
+
+Examples: Participatory, guiding, challenging, relaxing, theoretical, formal, inclusive.
+
+## Methods
+
+This phase invites to find activities that fulfil the objective and support the values and fulfil your objectives.
+
+Examples: World Cafe-style discussion, theory module on NAOMMIE, practise session on designing training concepts
+
+## Implementation
+
+Now it is time to build a schedule and a detailed plan what's going to happen and who does what.
+
+## Evaluation
+
+Lastly, it is important to define how you evaluate your actions during and after the event. The goal is to find out whether you are meeting the needs of your participants and your organisation. Are you fulfilling the purpose you set out to do?
+
+Examples: Survey, facilitated reflection groups, interviews, participatory needs check-ins during events. 
+
+## Further Reads
+
 - NAOMMIE booklets
-- https://www.salto-youth.net/tools/toolbox/tool/meet-naommie.1838/
+- Salto Youth Toolbox: https://www.salto-youth.net/tools/toolbox/tool/meet-naommie.1838/
+- Start with Why, Simon Sinek
