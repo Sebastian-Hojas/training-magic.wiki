@@ -4,6 +4,8 @@ The needs of your audience and their preferred way of learning at that moment is
 - Situational personal needs (movement, relaxation, inspiration, knowledge, stimulation, ..)
 - Assumptions and previous knowledge
 
+## Learning journey
+
 On a higher level, a learning journey benefits from being personalised:
 
 1. Giving learners choice.
@@ -13,8 +15,9 @@ On a higher level, a learning journey benefits from being personalised:
 5. Support when needed.
 6. Providing different personal contact points (emotions and personal preferences play a big role in learning) 
 
-Built up on [Litmanen]
+_Built up on [Litmanen]_
 
+## Delivery
 
 On delivery, diversification helps to maximise catering for situational needs:
 
