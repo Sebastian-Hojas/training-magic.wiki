@@ -5,7 +5,7 @@ For a host of a learning environment, many models helping us understand and acco
 * What primary social needs is a learner trying to meet? What activities could naturally support to meet those?
 * Why are individuals responding with criticism or resistance?
 
-# Evolving needs in a group's context
+# Individual needs in a group setting
 
 Some need-based methodologies, such as Non-Violent Communication, build up on the belief that human needs are universal. While every human has the same fundamental needs, their strategies how to meet them differ. In a context of group dynamics, that means that every individual goes through a unique expression of needs. Group dynamics is the simplification of the collective needs and resulting behaviour.
 Looking at different phases might help to guess common needs and behaviour.
@@ -43,3 +43,7 @@ At this stage, I do not just want to be part of something (inclusion), or be inc
 
 - Typical needs: **Affection**, belonging, mutuality
 - Possible fears: Rejection (personality)
+
+# Further reading
+
+- FIRO-B: [humanelement.com](https://thehumanelement.com/pages/firo-theory/), [mysourcingleader.com](https://mysourcingleader.com/firo-stages-of-team-development/)
