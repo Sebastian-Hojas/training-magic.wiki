@@ -1,0 +1,45 @@
+For a host of a learning environment, many models helping us understand and accommodate to group dynamics are available. Exploring group dynamics can help address questions such as:
+
+* What is needed for the learner to be able to engage more in the learning matter?
+* What unfilled social needs distract the learner from focusing on their learning aim?
+* What primary social needs is a learner trying to meet? What activities could naturally support to meet those?
+* Why are individuals responding with criticism or resistance?
+
+# Evolving needs in a group's context
+
+Some need-based methodologies, such as Non-Violent Communication, build up on the belief that human needs are universal. While every human has the same fundamental needs, their strategies how to meet them differ. In a context of group dynamics, that means that every individual goes through a unique expression of needs. Group dynamics is the simplification of the collective needs and resulting behaviour.
+Looking at different phases might help to guess common needs and behaviour.
+
+## 1. Inclusion
+
+The first stage describes the needs for being part of a group on an initial level. 
+
+- Typical needs: **Inclusion**, consideration, community
+- Possible fears: Rejection
+
+What can be helpful in this stage?
+
+* Ensuring people know each others' names.
+* Ensuring and demonstrating that you as a trainer know everyone's names
+* Hosting a safe atmosphere for expression
+* Keeping attention on in-groups (and their benefits and dangers)
+
+## 2. Control
+
+The second stage can sometimes feel like a battle of control in a group. Through debating or sharing own experiences, learners might try to demonstrate their competence. At this stage, it is not just about being part of a group, but also about being respected as a crucial and competent member. As a trainer, it might be tempting to fight against what might seem like a show off. Instead, giving some space for expression of competence can be helpful.
+
+- Typical needs: **Competence**, respect
+- Possible fears: humiliation, 
+
+What can be helpful in this stage?
+
+* Giving space for showing competence
+* Respectful and considerate disagreements
+* Acknowledgement of experiences and viewpoints
+
+## 3. Openness
+
+At this stage, I do not just want to be part of something (inclusion), or be included because of my contribution and competence (control), but I want to be accepted and belong as the person I am. The act of opening up and showing yourself comes naturally with vulnerability. Rejection on this stage tends to hurt way more than during the stage of inclusion.
+
+- Typical needs: **Affection**, belonging, mutuality
+- Possible fears: Rejection (personality)
