@@ -46,4 +46,4 @@ At this stage, I do not just want to be part of something (inclusion), or be inc
 
 # Further reading
 
-- FIRO-B: [humanelement.com](https://thehumanelement.com/pages/firo-theory/), [mysourcingleader.com](https://mysourcingleader.com/firo-stages-of-team-development/)
+- FIRO-B: [humanelement.com](https://thehumanelement.com/pages/firo-theory/), [mysourcingleader.com](https://mysourcingleader.com/firo-stages-of-team-development/), [Consulting Psychologists Press](https://www.slideshare.net/GauravSingh113/firo-b-14815912)
