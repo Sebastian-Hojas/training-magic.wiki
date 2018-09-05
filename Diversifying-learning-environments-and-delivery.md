@@ -1,18 +1,20 @@
-The needs of your audience and their preferred way of learning at that moment is very likely to differ greatly. Some of the dimensions that they might differ in:
+The needs of your audience and their preferred ways of learning at that very moment is likely to differ greatly. Some of the dimensions that they might differ in are:
 
 - Their motivation and purpose why they are here
 - Situational personal needs (movement, relaxation, inspiration, knowledge, stimulation, ..)
 - Assumptions and previous knowledge
+
+Instead of analysing individuals' preferences and learnings styles, we found it more effective to consider approaches to diversify the learning journey and delivery.
 
 ## Learning journey
 
 On a higher level, a learning journey benefits from being personalised:
 
 1. Giving learners choice.
-2. Offer diversity. 
-3. Leave room for emergence and adjustments (through interaction between learner, sharing of resources, suggestions, ..). 
-4. Optional learning paths (catering for specific needs and allowing different speeds)
-5. Support when needed.
+2. Offering diversity. 
+3. Leaving room for emergence and adjustments (through interaction between learner, sharing of resources, suggestions, ..). 
+4. Providing optional learning paths (catering for specific needs and allowing different speeds)
+5. Providing support when needed.
 6. Providing different personal contact points (emotions and personal preferences play a big role in learning) 
 
 _Built up on [Litmanen]_
