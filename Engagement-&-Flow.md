@@ -1,4 +1,5 @@
 There are different models that help to drive engagement in the group. Loeher and Schwartz base engagement on four different pillars:
+
 * Physically energised (nutrition, sleep, movement, ..)
 * Emotionally connected (openness, trust, enjoyment, ..)
 * Mentally focused (focus, challenged, positive outlook, ..) 
