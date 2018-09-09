@@ -109,3 +109,4 @@ Examples: Survey, facilitated reflection groups, interviews, participatory needs
 - Salto Youth Toolbox: https://www.salto-youth.net/tools/toolbox/tool/meet-naommie.1838/
 - Start with Why, Simon Sinek
 - Needs discovery from Nonviolent Communication: A Language of Life, Marshal B. Rosenberg
+- [Training Material Development Guide - Swedish Civil Contingencies Agency](https://www.msb.se/RibData/Filer/pdf/26433.pdf)
