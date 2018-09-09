@@ -29,3 +29,4 @@ To help learners get into a state of flow
 # Further reading:
 
 * [Power of Full Engagement, Loeher and Schwartz](https://www.amazon.com/Power-Full-Engagement-Managing-Performance/dp/0743226755)
+* [Flow, Wikipedia](https://en.wikipedia.org/wiki/Flow_(psychology))
