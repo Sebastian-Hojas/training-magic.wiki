@@ -8,3 +8,4 @@ As hosts of any intense learning experience, the question of bridging the gap of
 # Further reading
 
 - ["22 Powerful Closure Activities" - edutopia.org](https://www.edutopia.org/blog/22-powerful-closure-activities-todd-finley)
+- ["Conducting a workshop" - ctb.ku.edu](https://ctb.ku.edu/en/table-of-contents/structure/training-and-technical-assistance/workshops/main)
