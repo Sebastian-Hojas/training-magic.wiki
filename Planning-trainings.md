@@ -68,6 +68,8 @@ The aim is heavily derived from the needs of the participants, the organisation 
 
 > The Lean Service Creation Crash Course aim to support participants in their journey of tackling problems and pushing for changing the ways of working with our clients to a more collaborative, fun, lean and efficient way. (Lean Service Creation training, 2018, Futurice)
 
+> The aim of the T4ET is to have a safe learning environment where trainees are enabled to develop their knowledge, skill set and attitude to be confident and willing to design, facilitate and evaluate learning experiences in EYP and share this with the network. (Training for Trainers, 2018, European Youth Parliament)
+
 ## Objectives
 
 To concretise the aim, objectives can be used. The idea is to create measurable, evaluable & realistic checkboxes for your training.
