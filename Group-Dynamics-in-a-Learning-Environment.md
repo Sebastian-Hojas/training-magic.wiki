@@ -18,13 +18,14 @@ The first stage describes the needs for being part of a group on an initial leve
 
 - Typical needs: **Inclusion**, consideration, community
 - Possible fears: Rejection, being ignored
+- Behaviour that might indicate needs: Politeness, adaptation (low resistance), dependance on leadership, order and structure
 
 What can be helpful in this stage?
 
 * Ensuring people know each others' names.
 * Ensuring and demonstrating that you as a trainer know everyone's names
 * Hosting a safe atmosphere for expression
-* Keeping attention on in-groups (and their benefits and dangers)
+* Carefully considering requests
 
 ## 2. Control
 
@@ -32,12 +33,14 @@ The second stage can sometimes feel like a battle of control in a group. Through
 
 - Typical needs: **Competence**, respect
 - Possible fears: Humiliation
-
+- Behaviour that might indicate needs: Resistance, competition, challenging feedback, highlighted differences of opinions, conflict
+ 
 What can be helpful in this stage?
 
 * Giving space for showing competence
 * Respectful and considerate disagreements
 * Acknowledgement of experiences and viewpoints
+* Keeping attention on in-groups (and their benefits and dangers)
 
 ## 3. Openness
 
@@ -45,6 +48,7 @@ At this stage, I do not just want to be part of something (inclusion), or be inc
 
 - Typical needs: **Affection**, belonging, mutuality
 - Possible fears: Rejection (personality)
+- Behaviour that might indicate needs: Request group loyalty and unity, open feedback, tribalism, open sharing of feelings, needs and ideas
 
 # Further reading
 
