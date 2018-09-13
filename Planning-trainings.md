@@ -51,10 +51,10 @@ When in contact with trainees, different angles can be used to harvest needs:
 
 ### What if I don't know my audience yet?
 
-In many cases, the actual trainees are not reachable before the training. While in this case we cannot verify the needs of them, we can generalise and guess them educatedly:
+In many cases, the actual trainees are not reachable before the training. While in this case we cannot verify the needs of them, we can generalise and try to guess them:
 
 - **Feedback from previous trainings with a similar audience**: A past experience can be helpful to understand the problem that you are addressing.
-- **Interview/Survey people similar to you trainees**: Talking or surveying people who are in similar positions and have a similar background can be helpful in this case.
+- **Interview/Survey people similar to your trainees**: Talking or surveying people who are in similar positions and have a similar background can be helpful in this case.
 - **Preparing different approaches**: The less you know your audience, the more helpful it will be to prepare for adaptability. Changing focus and methods on the spot, or giving participants a choice what to focus on is will help to serve the needs of the participants.
 - **Multiple trainings for different groups**: In many case it can be helpful to split the group based on their individual needs.
 
